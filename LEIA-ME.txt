@@ -1,0 +1,17 @@
+VANESSA SOLLO — ABBA & FLASHBACKS
+
+Esta pasta contém uma primeira versão do mini site de apresentação.
+
+ARQUIVOS
+- index.html: página principal.
+- assets/video/: teasers horizontal e vertical comprimidos para uso na web.
+- assets/img/show-live.jpg: imagem de capa extraída do teaser horizontal.
+
+COMO VISUALIZAR
+Abra o arquivo index.html em um navegador. Para testar os vídeos, mantenha toda a estrutura de pastas.
+
+PUBLICAÇÃO
+A página pode ser publicada em hospedagem estática, como GitHub Pages. Envie o index.html e a pasta assets mantendo os caminhos e nomes dos arquivos.
+
+OBSERVAÇÃO
+O botão de contato direciona atualmente para o Instagram público da Vanessa. Podemos substituir por WhatsApp/e-mail da produção quando o contato for definido.
